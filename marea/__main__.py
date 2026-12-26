@@ -8,7 +8,6 @@ import platform
 import sys
 from datetime import date
 from pathlib import Path
-from statistics import median
 
 import psutil
 
@@ -57,7 +56,7 @@ def _procesador() -> str:
 
 
 def juntar(archivos: list[Path], salida: Path) -> dict:
-    """La mediana de cada punto entre todas las vueltas. Los tiempos para la animación salen de la vuelta de en medio."""
+    """La peor vuelta de cada punto: si en una máquina se trabó, ese ritmo no está garantizado."""
     vueltas = [json.loads(f.read_text(encoding="utf-8")) for f in archivos]
     puntos: dict[tuple, list[dict]] = {}
     for v in vueltas:
@@ -68,20 +67,20 @@ def juntar(archivos: list[Path], salida: Path) -> dict:
         raise SystemExit(f"Faltan corridas de {incompletos}")
     pasos: dict[str, dict] = {p: {"ritmos": []} for p in PASOS if any(k[0] == p for k in puntos)}
     for (paso, ritmo, fila), cs in sorted(puntos.items(), key=lambda x: x[0][1]):
-        medio = sorted(cs, key=lambda c: c["normal"]["porcentaje_bien"])[len(cs) // 2]
-        n = medio["normal"]
+        peor = min(cs, key=lambda c: (c["normal"]["porcentaje_bien"], -c["normal"]["respuesta"]["p95"]))
+        n = peor["normal"]
         punto = {
             "ritmo": ritmo,
-            "bien": medio["normal"]["porcentaje_bien"],
+            "bien": n["porcentaje_bien"],
             "vueltas": [c["normal"]["porcentaje_bien"] for c in cs],
-            "p95": round(median(c["normal"]["respuesta"]["p95"] for c in cs)),
-            "nucleos": {k: round(median(c["nucleos"][k] for c in cs), 2) for k in ("api", "base")},
+            "p95": round(n["respuesta"]["p95"]),
+            "nucleos": {k: peor["nucleos"][k] for k in ("api", "base")},
             "llegaron": n["llegaron"],
             "fuera": n["no_cupieron"] + n["sin_terminar"],
             "fines": n["fines"],
         }
         if fila:
-            pasos[paso]["fila"] = {**punto, "fila": fila, "bien_fila": medio["en_fila"]["porcentaje_bien"]}
+            pasos[paso]["fila"] = {**punto, "fila": fila, "bien_fila": peor["en_fila"]["porcentaje_bien"]}
         else:
             pasos[paso]["ritmos"].append(punto)
     for p in pasos.values():

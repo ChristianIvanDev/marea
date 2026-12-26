@@ -15,7 +15,7 @@
 html { color-scheme: light dark; -webkit-text-size-adjust: 100%; }
 body { background: var(--fondo); color: var(--tinta); font: 400 1.15rem/1.5 'Sofia Sans Variable', system-ui, sans-serif; }
 h1, h2, .bien strong, .dentro b, #cuantas, td, th button { font-family: 'Sofia Sans Extra Condensed Variable', 'Arial Narrow', sans-serif; font-variant-numeric: tabular-nums; }
-h1 { max-width: 15ch; font-size: clamp(3.2rem, 1.6rem + 7vw, 7rem); font-weight: 850; line-height: 0.88; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: clamp(3.2rem, 1.6rem + 7vw, 7rem); font-weight: 850; line-height: 0.88; letter-spacing: -0.01em; text-wrap: balance; }
 h2 { font-size: clamp(1.9rem, 1.6rem + 1.1vw, 2.5rem); font-weight: 780; line-height: 1; text-wrap: balance; }
 a { color: inherit; text-underline-offset: 0.2em; }
 button { font: inherit; font-weight: 650; min-height: 48px; padding: 0.3rem 1.2rem; border: 2px solid var(--tinta); border-radius: 0.5rem; background: none; color: var(--tinta); cursor: pointer; touch-action: manipulation; }

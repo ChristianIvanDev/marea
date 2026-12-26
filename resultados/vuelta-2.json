@@ -1,0 +1,4618 @@
+{
+ "fecha": "2026-12-26",
+ "equipo": {
+  "sistema": "Linux",
+  "nucleos": 4,
+  "procesador": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.14.11"
+ },
+ "corridas": [
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 20,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 301,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 301,
+      "ms": [
+       13,
+       13,
+       14,
+       14,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       15,
+       15,
+       16,
+       16,
+       17,
+       18,
+       19,
+       22,
+       37,
+       322
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.7,
+     "p95": 3.8,
+     "p99": 23.6,
+     "max": 309.7
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.1,
+      "p95": 3.7,
+      "p99": 12.0,
+      "max": 12.9
+     },
+     "horas": {
+      "p50": 2.6,
+      "p95": 3.6,
+      "p99": 4.1,
+      "max": 12.5
+     },
+     "apartar": {
+      "p50": 2.6,
+      "p95": 25.1,
+      "p99": 142.1,
+      "max": 309.7
+     }
+    },
+    "estados": {
+     "200": 1250,
+     "201": 301
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 316,
+   "guardadas": 316,
+   "nucleos": {
+    "api": 0.15,
+    "base": 0.1,
+    "k6": 0.06,
+    "equipo": 0.4
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.1,
+    "LWLock": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 300,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 300,
+      "ms": [
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       13,
+       14,
+       17,
+       50
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.1,
+     "p95": 2.7,
+     "p99": 5.3,
+     "max": 39.3
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.4,
+      "p95": 2.7,
+      "p99": 3.1,
+      "max": 4.8
+     },
+     "horas": {
+      "p50": 2.1,
+      "p95": 2.5,
+      "p99": 3.2,
+      "max": 8.4
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 5.3,
+      "p99": 9.8,
+      "max": 39.3
+     }
+    },
+    "estados": {
+     "200": 1245,
+     "201": 300
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 316,
+   "guardadas": 316,
+   "nucleos": {
+    "api": 0.11,
+    "base": 0.08,
+    "k6": 0.06,
+    "equipo": 0.32
+   },
+   "esperas": {
+    "Trabajando": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 301,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 301,
+      "ms": [
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       14,
+       14,
+       14,
+       17,
+       24,
+       306
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.1,
+     "p95": 3.2,
+     "p99": 12.1,
+     "max": 294.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.4,
+      "p95": 3.0,
+      "p99": 11.3,
+      "max": 12.6
+     },
+     "horas": {
+      "p50": 2.1,
+      "p95": 3.1,
+      "p99": 3.7,
+      "max": 14.0
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 8.8,
+      "p99": 177.4,
+      "max": 294.0
+     }
+    },
+    "estados": {
+     "200": 1258,
+     "201": 301
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 317,
+   "guardadas": 317,
+   "nucleos": {
+    "api": 0.11,
+    "base": 0.09,
+    "k6": 0.06,
+    "equipo": 0.34
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "LWLock": 0.1,
+    "IO": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 300,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 300,
+      "ms": [
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       14,
+       16,
+       92
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.1,
+     "p95": 2.7,
+     "p99": 4.1,
+     "max": 83.5
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.3,
+      "p95": 2.7,
+      "p99": 3.4,
+      "max": 6.4
+     },
+     "horas": {
+      "p50": 2.1,
+      "p95": 2.6,
+      "p99": 3.4,
+      "max": 14.5
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 3.0,
+      "p99": 22.9,
+      "max": 83.5
+     }
+    },
+    "estados": {
+     "200": 1249,
+     "201": 300
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 316,
+   "guardadas": 316,
+   "nucleos": {
+    "api": 0.12,
+    "base": 0.09,
+    "k6": 0.06,
+    "equipo": 0.34
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 40,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 601,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 601,
+      "ms": [
+       12,
+       13,
+       13,
+       13,
+       14,
+       14,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       15,
+       15,
+       15,
+       16,
+       16,
+       17,
+       20,
+       96
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.6,
+     "p95": 3.3,
+     "p99": 5.8,
+     "max": 84.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.8,
+      "p95": 3.5,
+      "p99": 4.5,
+      "max": 12.7
+     },
+     "horas": {
+      "p50": 2.6,
+      "p95": 3.1,
+      "p99": 3.9,
+      "max": 18.1
+     },
+     "apartar": {
+      "p50": 2.6,
+      "p95": 3.8,
+      "p99": 31.6,
+      "max": 84.9
+     }
+    },
+    "estados": {
+     "200": 2498,
+     "201": 601
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 631,
+   "guardadas": 631,
+   "nucleos": {
+    "api": 0.29,
+    "base": 0.17,
+    "k6": 0.12,
+    "equipo": 0.69
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "Client": 0.1,
+    "IO": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 40,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 601,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 601,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       14,
+       15,
+       32,
+       161
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.1,
+     "p95": 3.0,
+     "p99": 17.0,
+     "max": 150.1
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.1,
+      "p95": 2.7,
+      "p99": 4.1,
+      "max": 14.0
+     },
+     "horas": {
+      "p50": 2.1,
+      "p95": 2.7,
+      "p99": 3.6,
+      "max": 13.6
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 16.9,
+      "p99": 79.9,
+      "max": 150.1
+     }
+    },
+    "estados": {
+     "200": 2491,
+     "201": 601
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 631,
+   "guardadas": 631,
+   "nucleos": {
+    "api": 0.2,
+    "base": 0.16,
+    "k6": 0.11,
+    "equipo": 0.56
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.1,
+    "LWLock": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 40,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 601,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 601,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       15,
+       118
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 2.7,
+     "p99": 4.9,
+     "max": 108.7
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.0,
+      "p95": 2.7,
+      "p99": 4.0,
+      "max": 14.3
+     },
+     "horas": {
+      "p50": 2.0,
+      "p95": 2.7,
+      "p99": 3.5,
+      "max": 14.2
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 2.9,
+      "p99": 13.7,
+      "max": 108.7
+     }
+    },
+    "estados": {
+     "200": 2501,
+     "201": 601
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 632,
+   "guardadas": 632,
+   "nucleos": {
+    "api": 0.2,
+    "base": 0.16,
+    "k6": 0.11,
+    "equipo": 0.55
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "LWLock": 0.0,
+    "IO": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 40,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 601,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 601,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       13,
+       13,
+       14,
+       19,
+       74,
+       289
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 3.3,
+     "p99": 52.6,
+     "max": 280.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1.9,
+      "p95": 2.7,
+      "p99": 10.7,
+      "max": 12.3
+     },
+     "horas": {
+      "p50": 2.0,
+      "p95": 3.1,
+      "p99": 4.7,
+      "max": 19.4
+     },
+     "apartar": {
+      "p50": 1.9,
+      "p95": 56.7,
+      "p99": 180.8,
+      "max": 280.6
+     }
+    },
+    "estados": {
+     "200": 2490,
+     "201": 601
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 632,
+   "guardadas": 632,
+   "nucleos": {
+    "api": 0.21,
+    "base": 0.17,
+    "k6": 0.1,
+    "equipo": 0.59
+   },
+   "esperas": {
+    "LWLock": 0.1,
+    "IO": 0.1,
+    "Trabajando": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 60,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       11,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       13,
+       13,
+       13,
+       13,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       16,
+       22,
+       42,
+       196
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.4,
+     "p95": 4.0,
+     "p99": 23.4,
+     "max": 182.5
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.3,
+      "p95": 3.7,
+      "p99": 10.3,
+      "max": 46.0
+     },
+     "horas": {
+      "p50": 2.4,
+      "p95": 3.5,
+      "p99": 8.0,
+      "max": 30.6
+     },
+     "apartar": {
+      "p50": 2.5,
+      "p95": 17.1,
+      "p99": 106.1,
+      "max": 182.5
+     }
+    },
+    "estados": {
+     "200": 3735,
+     "201": 901
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 946,
+   "guardadas": 946,
+   "nucleos": {
+    "api": 0.39,
+    "base": 0.26,
+    "k6": 0.16,
+    "equipo": 0.95
+   },
+   "esperas": {
+    "LWLock": 0.2,
+    "Trabajando": 0.1,
+    "IO": 0.1,
+    "Client": 0.1
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 60,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 900,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 900,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       13,
+       15,
+       45,
+       268,
+       636
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 25.8,
+     "p99": 178.8,
+     "max": 569.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1.9,
+      "p95": 25.6,
+      "p99": 256.1,
+      "max": 394.6
+     },
+     "horas": {
+      "p50": 2.0,
+      "p95": 19.3,
+      "p99": 46.3,
+      "max": 409.4
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 52.8,
+      "p99": 393.2,
+      "max": 569.4
+     }
+    },
+    "estados": {
+     "200": 3722,
+     "201": 900
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 946,
+   "guardadas": 946,
+   "nucleos": {
+    "api": 0.29,
+    "base": 0.24,
+    "k6": 0.16,
+    "equipo": 0.82
+   },
+   "esperas": {
+    "LWLock": 0.3,
+    "Trabajando": 0.2,
+    "IO": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 60,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 900,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 900,
+      "ms": [
+       9,
+       9,
+       9,
+       9,
+       9,
+       9,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       12,
+       43
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 1.8,
+     "p95": 2.2,
+     "p99": 3.2,
+     "max": 16.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1.6,
+      "p95": 1.9,
+      "p99": 3.5,
+      "max": 12.1
+     },
+     "horas": {
+      "p50": 1.9,
+      "p95": 2.3,
+      "p99": 3.1,
+      "max": 16.2
+     },
+     "apartar": {
+      "p50": 1.7,
+      "p95": 2.0,
+      "p99": 4.6,
+      "max": 14.1
+     }
+    },
+    "estados": {
+     "200": 3736,
+     "201": 900
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 945,
+   "guardadas": 945,
+   "nucleos": {
+    "api": 0.26,
+    "base": 0.2,
+    "k6": 0.14,
+    "equipo": 0.71
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 60,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       12,
+       13,
+       14,
+       15,
+       21,
+       65,
+       359
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 3.7,
+     "p99": 36.7,
+     "max": 349.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1.8,
+      "p95": 3.2,
+      "p99": 20.6,
+      "max": 168.9
+     },
+     "horas": {
+      "p50": 2.1,
+      "p95": 3.3,
+      "p99": 14.0,
+      "max": 28.0
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 19.0,
+      "p99": 209.0,
+      "max": 349.0
+     }
+    },
+    "estados": {
+     "200": 3741,
+     "201": 901
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 947,
+   "guardadas": 947,
+   "nucleos": {
+    "api": 0.31,
+    "base": 0.25,
+    "k6": 0.15,
+    "equipo": 0.83
+   },
+   "esperas": {
+    "Trabajando": 0.3,
+    "LWLock": 0.2,
+    "IO": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 80,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1201,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1201,
+      "ms": [
+       13,
+       14,
+       15,
+       17,
+       17,
+       18,
+       18,
+       19,
+       19,
+       20,
+       20,
+       20,
+       21,
+       21,
+       22,
+       23,
+       25,
+       29,
+       41,
+       61,
+       175
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 3.6,
+     "p95": 11.2,
+     "p99": 20.0,
+     "max": 107.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.9,
+      "p95": 10.8,
+      "p99": 19.5,
+      "max": 49.3
+     },
+     "horas": {
+      "p50": 3.2,
+      "p95": 10.7,
+      "p99": 17.7,
+      "max": 36.1
+     },
+     "apartar": {
+      "p50": 4.3,
+      "p95": 12.9,
+      "p99": 44.2,
+      "max": 94.5
+     }
+    },
+    "estados": {
+     "200": 5003,
+     "201": 1201
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1262,
+   "guardadas": 1262,
+   "nucleos": {
+    "api": 0.66,
+    "base": 0.4,
+    "k6": 0.24,
+    "equipo": 1.51
+   },
+   "esperas": {
+    "Trabajando": 0.4,
+    "Client": 0.3,
+    "IO": 0.0,
+    "LWLock": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 80,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1201,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1201,
+      "ms": [
+       9,
+       10,
+       11,
+       11,
+       11,
+       12,
+       12,
+       12,
+       13,
+       13,
+       14,
+       15,
+       18,
+       24,
+       39,
+       59,
+       91,
+       139,
+       200,
+       304,
+       647
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.2,
+     "p95": 53.0,
+     "p99": 168.1,
+     "max": 360.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.1,
+      "p95": 70.1,
+      "p99": 192.8,
+      "max": 279.8
+     },
+     "horas": {
+      "p50": 2.2,
+      "p95": 34.4,
+      "p99": 59.7,
+      "max": 241.2
+     },
+     "apartar": {
+      "p50": 2.5,
+      "p95": 147.1,
+      "p99": 234.7,
+      "max": 360.4
+     }
+    },
+    "estados": {
+     "200": 5008,
+     "201": 1201
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1262,
+   "guardadas": 1262,
+   "nucleos": {
+    "api": 0.44,
+    "base": 0.35,
+    "k6": 0.21,
+    "equipo": 1.14
+   },
+   "esperas": {
+    "LWLock": 0.9,
+    "Trabajando": 0.3,
+    "IO": 0.2,
+    "Client": 0.0,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 80,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1201,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1201,
+      "ms": [
+       11,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       13,
+       14,
+       15,
+       16,
+       18,
+       27,
+       41,
+       57,
+       81,
+       105,
+       135,
+       185,
+       545
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.3,
+     "p95": 47.8,
+     "p99": 135.0,
+     "max": 424.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.3,
+      "p95": 46.8,
+      "p99": 185.5,
+      "max": 318.2
+     },
+     "horas": {
+      "p50": 2.3,
+      "p95": 18.6,
+      "p99": 51.1,
+      "max": 94.8
+     },
+     "apartar": {
+      "p50": 2.6,
+      "p95": 118.9,
+      "p99": 198.4,
+      "max": 424.6
+     }
+    },
+    "estados": {
+     "200": 4972,
+     "201": 1201
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1261,
+   "guardadas": 1261,
+   "nucleos": {
+    "api": 0.47,
+    "base": 0.35,
+    "k6": 0.22,
+    "equipo": 1.2
+   },
+   "esperas": {
+    "LWLock": 0.9,
+    "Trabajando": 0.3,
+    "IO": 0.2,
+    "Lock": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 80,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1201,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1201,
+      "ms": [
+       11,
+       12,
+       12,
+       12,
+       12,
+       13,
+       13,
+       13,
+       14,
+       14,
+       14,
+       15,
+       15,
+       16,
+       17,
+       18,
+       21,
+       27,
+       42,
+       62,
+       218
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.4,
+     "p95": 6.9,
+     "p99": 43.8,
+     "max": 196.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.4,
+      "p95": 4.4,
+      "p99": 13.1,
+      "max": 25.5
+     },
+     "horas": {
+      "p50": 2.4,
+      "p95": 4.2,
+      "p99": 9.6,
+      "max": 22.9
+     },
+     "apartar": {
+      "p50": 2.6,
+      "p95": 43.9,
+      "p99": 105.9,
+      "max": 196.0
+     }
+    },
+    "estados": {
+     "200": 4964,
+     "201": 1201
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1261,
+   "guardadas": 1261,
+   "nucleos": {
+    "api": 0.51,
+    "base": 0.38,
+    "k6": 0.23,
+    "equipo": 1.3
+   },
+   "esperas": {
+    "LWLock": 0.4,
+    "Trabajando": 0.3,
+    "IO": 0.2
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 100,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1501,
+    "porcentaje_bien": 68.62,
+    "fines": {
+     "bien": {
+      "personas": 1030,
+      "ms": [
+       27,
+       57,
+       86,
+       112,
+       153,
+       204,
+       279,
+       371,
+       438,
+       506,
+       614,
+       779,
+       1470,
+       1839,
+       2031,
+       2354,
+       2685,
+       2973,
+       3300,
+       3567,
+       4839
+      ]
+     },
+     "lenta": {
+      "personas": 471,
+      "ms": [
+       3125,
+       3286,
+       3658,
+       3800,
+       3963,
+       4108,
+       4195,
+       4241,
+       4290,
+       4332,
+       4425,
+       4520,
+       4618,
+       4660,
+       4684,
+       4712,
+       4731,
+       4750,
+       4831,
+       5368,
+       5803
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 420.9,
+     "p95": 1084.6,
+     "p99": 1236.7,
+     "max": 1329.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 418.3,
+      "p95": 1055.3,
+      "p99": 1227.6,
+      "max": 1251.3
+     },
+     "horas": {
+      "p50": 423.4,
+      "p95": 1081.6,
+      "p99": 1230.9,
+      "max": 1265.0
+     },
+     "apartar": {
+      "p50": 429.0,
+      "p95": 1132.2,
+      "p99": 1273.9,
+      "max": 1329.0
+     }
+    },
+    "estados": {
+     "200": 6226,
+     "201": 1501,
+     "409": 1
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1577,
+   "guardadas": 1577,
+   "nucleos": {
+    "api": 0.94,
+    "base": 0.49,
+    "k6": 0.24,
+    "equipo": 1.89
+   },
+   "esperas": {
+    "Client": 2.7,
+    "LWLock": 0.9,
+    "Trabajando": 0.4,
+    "IO": 0.2,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 100,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1501,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1501,
+      "ms": [
+       11,
+       14,
+       14,
+       15,
+       15,
+       15,
+       16,
+       17,
+       18,
+       19,
+       25,
+       34,
+       46,
+       69,
+       126,
+       214,
+       268,
+       377,
+       507,
+       668,
+       1099
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 3.4,
+     "p95": 123.7,
+     "p99": 313.7,
+     "max": 367.8
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.2,
+      "p95": 155.1,
+      "p99": 308.5,
+      "max": 367.8
+     },
+     "horas": {
+      "p50": 3.0,
+      "p95": 102.6,
+      "p99": 225.8,
+      "max": 346.2
+     },
+     "apartar": {
+      "p50": 6.3,
+      "p95": 206.2,
+      "p99": 330.1,
+      "max": 363.8
+     }
+    },
+    "estados": {
+     "200": 6228,
+     "201": 1501
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1577,
+   "guardadas": 1577,
+   "nucleos": {
+    "api": 0.63,
+    "base": 0.47,
+    "k6": 0.28,
+    "equipo": 1.58
+   },
+   "esperas": {
+    "LWLock": 1.3,
+    "IO": 0.3,
+    "Trabajando": 0.3,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 100,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1500,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1500,
+      "ms": [
+       10,
+       12,
+       13,
+       13,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       16,
+       17,
+       19,
+       23,
+       31,
+       47,
+       62,
+       80,
+       115,
+       173,
+       373
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.7,
+     "p95": 33.0,
+     "p99": 112.2,
+     "max": 245.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.8,
+      "p95": 35.2,
+      "p99": 97.2,
+      "max": 168.4
+     },
+     "horas": {
+      "p50": 2.4,
+      "p95": 22.7,
+      "p99": 36.3,
+      "max": 172.9
+     },
+     "apartar": {
+      "p50": 3.5,
+      "p95": 98.7,
+      "p99": 163.4,
+      "max": 245.4
+     }
+    },
+    "estados": {
+     "200": 6230,
+     "201": 1500
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1576,
+   "guardadas": 1576,
+   "nucleos": {
+    "api": 0.57,
+    "base": 0.45,
+    "k6": 0.27,
+    "equipo": 1.47
+   },
+   "esperas": {
+    "LWLock": 0.7,
+    "Trabajando": 0.4,
+    "IO": 0.2,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 100,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1500,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1500,
+      "ms": [
+       9,
+       11,
+       12,
+       12,
+       13,
+       13,
+       14,
+       15,
+       16,
+       16,
+       17,
+       19,
+       23,
+       29,
+       39,
+       50,
+       65,
+       83,
+       110,
+       173,
+       457
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.5,
+     "p95": 33.3,
+     "p99": 152.9,
+     "max": 344.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.6,
+      "p95": 7.7,
+      "p99": 53.2,
+      "max": 206.9
+     },
+     "horas": {
+      "p50": 2.3,
+      "p95": 7.0,
+      "p99": 17.1,
+      "max": 117.7
+     },
+     "apartar": {
+      "p50": 3.5,
+      "p95": 153.6,
+      "p99": 265.5,
+      "max": 344.6
+     }
+    },
+    "estados": {
+     "200": 6224,
+     "201": 1500
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1576,
+   "guardadas": 1576,
+   "nucleos": {
+    "api": 0.62,
+    "base": 0.49,
+    "k6": 0.27,
+    "equipo": 1.56
+   },
+   "esperas": {
+    "LWLock": 1.4,
+    "Trabajando": 0.5,
+    "IO": 0.4,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 130,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1951,
+    "porcentaje_bien": 11.07,
+    "fines": {
+     "bien": {
+      "personas": 216,
+      "ms": [
+       100,
+       266,
+       335,
+       407,
+       468,
+       509,
+       603,
+       731,
+       854,
+       1016,
+       1145,
+       1306,
+       1417,
+       1604,
+       1792,
+       2044,
+       2224,
+       2360,
+       2712,
+       2956,
+       3439
+      ]
+     },
+     "lenta": {
+      "personas": 1475,
+      "ms": [
+       3024,
+       4712,
+       5923,
+       6698,
+       7163,
+       7675,
+       8033,
+       8442,
+       8782,
+       9095,
+       9643,
+       9873,
+       10153,
+       10366,
+       10573,
+       10901,
+       11002,
+       11061,
+       11137,
+       11960,
+       14856
+      ]
+     }
+    },
+    "no_cupieron": 260,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 1572.1,
+     "p95": 2726.5,
+     "p99": 2781.3,
+     "max": 2877.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1536.8,
+      "p95": 2725.9,
+      "p99": 2779.4,
+      "max": 2826.4
+     },
+     "horas": {
+      "p50": 1759.9,
+      "p95": 2723.1,
+      "p99": 2769.8,
+      "max": 2807.3
+     },
+     "apartar": {
+      "p50": 1414.7,
+      "p95": 2745.8,
+      "p99": 2810.2,
+      "max": 2877.2
+     }
+    },
+    "estados": {
+     "200": 7038,
+     "201": 1691,
+     "409": 6
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1791,
+   "guardadas": 1791,
+   "nucleos": {
+    "api": 1.0,
+    "base": 0.48,
+    "k6": 0.26,
+    "equipo": 1.98
+   },
+   "esperas": {
+    "Client": 3.3,
+    "LWLock": 1.0,
+    "Trabajando": 0.4,
+    "IO": 0.3,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 130,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1951,
+    "porcentaje_bien": 84.83,
+    "fines": {
+     "bien": {
+      "personas": 1655,
+      "ms": [
+       13,
+       17,
+       22,
+       55,
+       84,
+       242,
+       297,
+       324,
+       346,
+       375,
+       453,
+       638,
+       1097,
+       1388,
+       1981,
+       2220,
+       2695,
+       3224,
+       3732,
+       4147,
+       5143
+      ]
+     },
+     "lenta": {
+      "personas": 296,
+      "ms": [
+       2728,
+       3439,
+       3680,
+       3782,
+       3860,
+       3948,
+       4013,
+       4067,
+       4126,
+       4179,
+       4222,
+       4262,
+       4284,
+       4317,
+       4348,
+       4393,
+       4463,
+       4504,
+       4564,
+       4912,
+       5641
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 186.4,
+     "p95": 937.9,
+     "p99": 1056.4,
+     "max": 1130.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 168.8,
+      "p95": 906.0,
+      "p99": 969.0,
+      "max": 1021.8
+     },
+     "horas": {
+      "p50": 181.8,
+      "p95": 933.9,
+      "p99": 1052.7,
+      "max": 1092.1
+     },
+     "apartar": {
+      "p50": 238.6,
+      "p95": 1042.9,
+      "p99": 1099.9,
+      "max": 1130.9
+     }
+    },
+    "estados": {
+     "200": 8120,
+     "201": 1951,
+     "409": 4
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2050,
+   "guardadas": 2050,
+   "nucleos": {
+    "api": 0.78,
+    "base": 0.56,
+    "k6": 0.29,
+    "equipo": 1.82
+   },
+   "esperas": {
+    "LWLock": 2.2,
+    "IO": 0.4,
+    "Trabajando": 0.4,
+    "Lock": 0.1,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 130,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1951,
+    "porcentaje_bien": 92.11,
+    "fines": {
+     "bien": {
+      "personas": 1797,
+      "ms": [
+       12,
+       16,
+       20,
+       23,
+       30,
+       44,
+       71,
+       91,
+       118,
+       159,
+       191,
+       227,
+       263,
+       302,
+       337,
+       394,
+       419,
+       490,
+       628,
+       755,
+       1040
+      ]
+     },
+     "sin_servicio": {
+      "personas": 154,
+      "ms": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       8,
+       36
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 30.8,
+     "p95": 143.3,
+     "p99": 359.2,
+     "max": 503.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 29.9,
+      "p95": 139.6,
+      "p99": 336.6,
+      "max": 412.0
+     },
+     "horas": {
+      "p50": 29.6,
+      "p95": 110.8,
+      "p99": 358.3,
+      "max": 394.8
+     },
+     "apartar": {
+      "p50": 39.5,
+      "p95": 226.3,
+      "p99": 382.5,
+      "max": 503.2
+     }
+    },
+    "estados": {
+     "200": 7478,
+     "201": 1797,
+     "503": 154
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1897,
+   "guardadas": 1897,
+   "nucleos": {
+    "api": 0.78,
+    "base": 0.6,
+    "k6": 0.31,
+    "equipo": 1.92
+   },
+   "esperas": {
+    "LWLock": 1.8,
+    "Trabajando": 0.5,
+    "IO": 0.3,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 130,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 1951,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 1951,
+      "ms": [
+       11,
+       12,
+       12,
+       13,
+       14,
+       15,
+       17,
+       20,
+       25,
+       33,
+       41,
+       53,
+       72,
+       97,
+       126,
+       157,
+       193,
+       253,
+       306,
+       447,
+       957
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 3.3,
+     "p95": 124.2,
+     "p99": 274.7,
+     "max": 425.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.8,
+      "p95": 147.8,
+      "p99": 277.2,
+      "max": 425.0
+     },
+     "horas": {
+      "p50": 3.0,
+      "p95": 38.5,
+      "p99": 78.9,
+      "max": 326.7
+     },
+     "apartar": {
+      "p50": 9.7,
+      "p95": 258.1,
+      "p99": 376.2,
+      "max": 419.6
+     }
+    },
+    "estados": {
+     "200": 8119,
+     "201": 1951
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2050,
+   "guardadas": 2050,
+   "nucleos": {
+    "api": 0.79,
+    "base": 0.67,
+    "k6": 0.3,
+    "equipo": 2.02
+   },
+   "esperas": {
+    "LWLock": 5.0,
+    "Trabajando": 0.6,
+    "IO": 0.4,
+    "Lock": 0.2,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 160,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 2401,
+    "porcentaje_bien": 4.12,
+    "fines": {
+     "bien": {
+      "personas": 99,
+      "ms": [
+       335,
+       496,
+       532,
+       558,
+       581,
+       905,
+       930,
+       1176,
+       1199,
+       1252,
+       1302,
+       1352,
+       1569,
+       1952,
+       2055,
+       2084,
+       2113,
+       2150,
+       2272,
+       2756,
+       2997
+      ]
+     },
+     "lenta": {
+      "personas": 1801,
+      "ms": [
+       2620,
+       5578,
+       8269,
+       9690,
+       10202,
+       10795,
+       11381,
+       11924,
+       12469,
+       13031,
+       13509,
+       13803,
+       14118,
+       14403,
+       14712,
+       14864,
+       14945,
+       15064,
+       15119,
+       16214,
+       18589
+      ]
+     }
+    },
+    "no_cupieron": 501,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2523.0,
+     "p95": 3704.9,
+     "p99": 3956.5,
+     "max": 4031.1
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2724.7,
+      "p95": 3848.5,
+      "p99": 3978.3,
+      "max": 4021.5
+     },
+     "horas": {
+      "p50": 2760.3,
+      "p95": 3814.1,
+      "p99": 3950.5,
+      "max": 3976.3
+     },
+     "apartar": {
+      "p50": 2054.4,
+      "p95": 3660.5,
+      "p99": 3977.3,
+      "max": 4031.1
+     }
+    },
+    "estados": {
+     "200": 7928,
+     "201": 1900,
+     "409": 8
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2021,
+   "guardadas": 2021,
+   "nucleos": {
+    "api": 1.03,
+    "base": 0.49,
+    "k6": 0.29,
+    "equipo": 2.06
+   },
+   "esperas": {
+    "Client": 3.1,
+    "LWLock": 0.6,
+    "Trabajando": 0.5,
+    "IO": 0.1,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 160,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 2401,
+    "porcentaje_bien": 38.4,
+    "fines": {
+     "bien": {
+      "personas": 922,
+      "ms": [
+       149,
+       455,
+       719,
+       828,
+       959,
+       1053,
+       1251,
+       1333,
+       1463,
+       1619,
+       1714,
+       1855,
+       1979,
+       2127,
+       2346,
+       2544,
+       2836,
+       2959,
+       3187,
+       3554,
+       4075
+      ]
+     },
+     "lenta": {
+      "personas": 1437,
+      "ms": [
+       3565,
+       3856,
+       4206,
+       4418,
+       4720,
+       4836,
+       4932,
+       5094,
+       5357,
+       5604,
+       5770,
+       5969,
+       6092,
+       6288,
+       6410,
+       6530,
+       6600,
+       6702,
+       6788,
+       7281,
+       8737
+      ]
+     }
+    },
+    "no_cupieron": 42,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 741.0,
+     "p95": 1568.4,
+     "p99": 1617.1,
+     "max": 1641.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 737.0,
+      "p95": 1568.6,
+      "p99": 1618.6,
+      "max": 1641.9
+     },
+     "horas": {
+      "p50": 795.3,
+      "p95": 1571.5,
+      "p99": 1618.3,
+      "max": 1638.9
+     },
+     "apartar": {
+      "p50": 679.0,
+      "p95": 1557.3,
+      "p99": 1610.6,
+      "max": 1632.4
+     }
+    },
+    "estados": {
+     "200": 9791,
+     "201": 2359,
+     "409": 5
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2480,
+   "guardadas": 2480,
+   "nucleos": {
+    "api": 0.93,
+    "base": 0.65,
+    "k6": 0.32,
+    "equipo": 2.11
+   },
+   "esperas": {
+    "LWLock": 0.8,
+    "Trabajando": 0.5,
+    "IO": 0.2,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 160,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 2400,
+    "porcentaje_bien": 85.75,
+    "fines": {
+     "bien": {
+      "personas": 2058,
+      "ms": [
+       199,
+       374,
+       392,
+       408,
+       422,
+       431,
+       439,
+       447,
+       456,
+       464,
+       472,
+       482,
+       491,
+       499,
+       509,
+       519,
+       533,
+       549,
+       573,
+       633,
+       937
+      ]
+     },
+     "sin_servicio": {
+      "personas": 342,
+      "ms": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       4,
+       14,
+       26,
+       30,
+       32,
+       34,
+       35,
+       37,
+       39,
+       40,
+       42,
+       44,
+       47,
+       52,
+       96
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 87.9,
+     "p95": 138.8,
+     "p99": 188.2,
+     "max": 469.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 100.5,
+      "p95": 153.7,
+      "p99": 189.6,
+      "max": 442.0
+     },
+     "horas": {
+      "p50": 86.3,
+      "p95": 129.0,
+      "p99": 182.7,
+      "max": 429.2
+     },
+     "apartar": {
+      "p50": 85.1,
+      "p95": 143.7,
+      "p99": 414.0,
+      "max": 469.4
+     }
+    },
+    "estados": {
+     "200": 8531,
+     "201": 2058,
+     "503": 342
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2179,
+   "guardadas": 2179,
+   "nucleos": {
+    "api": 0.9,
+    "base": 0.67,
+    "k6": 0.37,
+    "equipo": 2.16
+   },
+   "esperas": {
+    "Trabajando": 0.8,
+    "LWLock": 0.1,
+    "IO": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 160,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 2401,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 2401,
+      "ms": [
+       13,
+       16,
+       17,
+       18,
+       19,
+       20,
+       22,
+       23,
+       26,
+       29,
+       37,
+       48,
+       63,
+       80,
+       104,
+       133,
+       170,
+       254,
+       334,
+       443,
+       977
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 4.7,
+     "p95": 86.2,
+     "p99": 236.3,
+     "max": 424.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 4.2,
+      "p95": 99.9,
+      "p99": 276.2,
+      "max": 424.2
+     },
+     "horas": {
+      "p50": 4.5,
+      "p95": 62.5,
+      "p99": 112.4,
+      "max": 379.2
+     },
+     "apartar": {
+      "p50": 8.1,
+      "p95": 200.0,
+      "p99": 348.7,
+      "max": 419.3
+     }
+    },
+    "estados": {
+     "200": 9935,
+     "201": 2401,
+     "409": 1
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2522,
+   "guardadas": 2522,
+   "nucleos": {
+    "api": 1.14,
+    "base": 0.9,
+    "k6": 0.4,
+    "equipo": 2.72
+   },
+   "esperas": {
+    "LWLock": 1.7,
+    "Trabajando": 0.9,
+    "IO": 0.2,
+    "Lock": 0.1,
+    "Client": 0.1
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 200,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3000,
+    "porcentaje_bien": 3.27,
+    "fines": {
+     "bien": {
+      "personas": 98,
+      "ms": [
+       148,
+       270,
+       313,
+       425,
+       574,
+       714,
+       860,
+       962,
+       1033,
+       1153,
+       1322,
+       1386,
+       1572,
+       1788,
+       1959,
+       2104,
+       2273,
+       2306,
+       2471,
+       2616,
+       2677
+      ]
+     },
+     "lenta": {
+      "personas": 1953,
+      "ms": [
+       2860,
+       5919,
+       9073,
+       11497,
+       13524,
+       14143,
+       14690,
+       15277,
+       15774,
+       16017,
+       16191,
+       16470,
+       16783,
+       17104,
+       17217,
+       17257,
+       17299,
+       17381,
+       17442,
+       19158,
+       21274
+      ]
+     }
+    },
+    "no_cupieron": 679,
+    "sin_terminar": 270,
+    "respuesta": {
+     "p50": 3052.3,
+     "p95": 4497.9,
+     "p99": 4559.2,
+     "max": 4613.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2863.1,
+      "p95": 4524.3,
+      "p99": 4573.9,
+      "max": 4613.0
+     },
+     "horas": {
+      "p50": 3248.5,
+      "p95": 4504.0,
+      "p99": 4543.1,
+      "max": 4588.5
+     },
+     "apartar": {
+      "p50": 2538.2,
+      "p95": 4469.3,
+      "p99": 4576.1,
+      "max": 4613.9
+     }
+    },
+    "estados": {
+     "200": 9543,
+     "201": 2113,
+     "409": 9
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2264,
+   "guardadas": 2468,
+   "nucleos": {
+    "api": 1.04,
+    "base": 0.51,
+    "k6": 0.29,
+    "equipo": 2.09
+   },
+   "esperas": {
+    "Client": 3.3,
+    "Trabajando": 0.6,
+    "LWLock": 0.2,
+    "IO": 0.1
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 200,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3001,
+    "porcentaje_bien": 11.0,
+    "fines": {
+     "bien": {
+      "personas": 330,
+      "ms": [
+       112,
+       327,
+       414,
+       527,
+       677,
+       819,
+       944,
+       1127,
+       1247,
+       1462,
+       1512,
+       1828,
+       2011,
+       2137,
+       2301,
+       2485,
+       2616,
+       2915,
+       3065,
+       3531,
+       3854
+      ]
+     },
+     "lenta": {
+      "personas": 2246,
+      "ms": [
+       3231,
+       5103,
+       5804,
+       6349,
+       6824,
+       7389,
+       7860,
+       8273,
+       8630,
+       9010,
+       9480,
+       9855,
+       10162,
+       10511,
+       10734,
+       10849,
+       10971,
+       11119,
+       11209,
+       11651,
+       13925
+      ]
+     }
+    },
+    "no_cupieron": 425,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 1596.5,
+     "p95": 2564.5,
+     "p99": 2737.4,
+     "max": 2795.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 1634.0,
+      "p95": 2582.4,
+      "p99": 2742.3,
+      "max": 2784.1
+     },
+     "horas": {
+      "p50": 1719.6,
+      "p95": 2563.6,
+      "p99": 2736.0,
+      "max": 2761.9
+     },
+     "apartar": {
+      "p50": 1285.4,
+      "p95": 2551.1,
+      "p99": 2730.4,
+      "max": 2795.2
+     }
+    },
+    "estados": {
+     "200": 10679,
+     "201": 2576,
+     "409": 11
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2727,
+   "guardadas": 2727,
+   "nucleos": {
+    "api": 0.96,
+    "base": 0.65,
+    "k6": 0.35,
+    "equipo": 2.18
+   },
+   "esperas": {
+    "Trabajando": 0.4,
+    "LWLock": 0.3,
+    "IO": 0.1,
+    "Client": 0.0,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 200,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3001,
+    "porcentaje_bien": 64.41,
+    "fines": {
+     "bien": {
+      "personas": 1933,
+      "ms": [
+       114,
+       442,
+       472,
+       485,
+       494,
+       502,
+       511,
+       519,
+       528,
+       536,
+       545,
+       554,
+       567,
+       578,
+       588,
+       599,
+       610,
+       624,
+       647,
+       685,
+       896
+      ]
+     },
+     "sin_servicio": {
+      "personas": 1068,
+      "ms": [
+       0,
+       1,
+       2,
+       12,
+       23,
+       30,
+       32,
+       34,
+       36,
+       37,
+       38,
+       40,
+       41,
+       42,
+       44,
+       46,
+       47,
+       49,
+       53,
+       68,
+       120
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 99.7,
+     "p95": 164.0,
+     "p99": 202.7,
+     "max": 304.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 107.0,
+      "p95": 157.2,
+      "p99": 197.1,
+      "max": 275.2
+     },
+     "horas": {
+      "p50": 99.0,
+      "p95": 163.2,
+      "p99": 192.0,
+      "max": 270.0
+     },
+     "apartar": {
+      "p50": 98.7,
+      "p95": 175.5,
+      "p99": 246.3,
+      "max": 304.6
+     }
+    },
+    "estados": {
+     "200": 7999,
+     "201": 1933,
+     "409": 1,
+     "503": 1068
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2083,
+   "guardadas": 2083,
+   "nucleos": {
+    "api": 0.91,
+    "base": 0.65,
+    "k6": 0.38,
+    "equipo": 2.25
+   },
+   "esperas": {
+    "LWLock": 0.8,
+    "Trabajando": 0.5,
+    "IO": 0.2,
+    "Client": 0.1
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 200,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3001,
+    "porcentaje_bien": 96.13,
+    "fines": {
+     "bien": {
+      "personas": 2885,
+      "ms": [
+       71,
+       283,
+       416,
+       513,
+       607,
+       684,
+       765,
+       838,
+       900,
+       965,
+       1012,
+       1061,
+       1105,
+       1158,
+       1217,
+       1272,
+       1330,
+       1391,
+       1462,
+       1563,
+       1982
+      ]
+     },
+     "sin_servicio": {
+      "personas": 116,
+      "ms": [
+       0,
+       0,
+       1,
+       3,
+       6,
+       12,
+       16,
+       20,
+       24,
+       33,
+       53,
+       64,
+       73,
+       79,
+       84,
+       90,
+       100,
+       107,
+       132,
+       196,
+       228
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 191.4,
+     "p95": 342.7,
+     "p99": 414.8,
+     "max": 573.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 194.4,
+      "p95": 360.7,
+      "p99": 437.3,
+      "max": 573.0
+     },
+     "horas": {
+      "p50": 185.7,
+      "p95": 325.0,
+      "p99": 392.9,
+      "max": 535.5
+     },
+     "apartar": {
+      "p50": 205.9,
+      "p95": 359.0,
+      "p99": 429.1,
+      "max": 527.9
+     }
+    },
+    "estados": {
+     "200": 11977,
+     "201": 2885,
+     "409": 5,
+     "503": 116
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 3036,
+   "guardadas": 3036,
+   "nucleos": {
+    "api": 1.54,
+    "base": 1.13,
+    "k6": 0.42,
+    "equipo": 3.4
+   },
+   "esperas": {
+    "LWLock": 5.0,
+    "Trabajando": 1.8,
+    "IO": 0.4,
+    "Lock": 0.4,
+    "Client": 0.1
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 250,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3750,
+    "porcentaje_bien": 0.93,
+    "fines": {
+     "bien": {
+      "personas": 35,
+      "ms": [
+       366,
+       392,
+       538,
+       607,
+       648,
+       658,
+       666,
+       668,
+       890,
+       998,
+       1033,
+       1120,
+       1143,
+       1174,
+       1237,
+       1355,
+       1437,
+       1826,
+       1890,
+       1921,
+       1978
+      ]
+     },
+     "lenta": {
+      "personas": 1266,
+      "ms": [
+       2194,
+       8793,
+       12130,
+       15151,
+       16781,
+       19015,
+       19882,
+       20240,
+       20792,
+       21152,
+       21453,
+       21504,
+       21589,
+       21683,
+       21730,
+       21754,
+       21773,
+       21786,
+       21803,
+       21840,
+       25084
+      ]
+     }
+    },
+    "no_cupieron": 1550,
+    "sin_terminar": 899,
+    "respuesta": {
+     "p50": 4474.4,
+     "p95": 5750.9,
+     "p99": 5890.6,
+     "max": 5979.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 4124.1,
+      "p95": 5805.1,
+      "p99": 5915.7,
+      "max": 5965.8
+     },
+     "horas": {
+      "p50": 4706.4,
+      "p95": 5738.1,
+      "p99": 5878.3,
+      "max": 5917.3
+     },
+     "apartar": {
+      "p50": 3507.4,
+      "p95": 5563.8,
+      "p99": 5873.0,
+      "max": 5979.0
+     }
+    },
+    "estados": {
+     "200": 8831,
+     "201": 1406,
+     "409": 6
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1596,
+   "guardadas": 2061,
+   "nucleos": {
+    "api": 1.04,
+    "base": 0.49,
+    "k6": 0.29,
+    "equipo": 2.07
+   },
+   "esperas": {
+    "Client": 3.8,
+    "Trabajando": 0.5,
+    "LWLock": 0.2,
+    "IO": 0.1,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 250,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3751,
+    "porcentaje_bien": 3.65,
+    "fines": {
+     "bien": {
+      "personas": 137,
+      "ms": [
+       262,
+       353,
+       515,
+       676,
+       796,
+       923,
+       962,
+       1105,
+       1321,
+       1411,
+       1546,
+       1667,
+       1879,
+       1919,
+       2037,
+       2209,
+       2348,
+       2506,
+       2595,
+       2639,
+       2873
+      ]
+     },
+     "lenta": {
+      "personas": 2476,
+      "ms": [
+       2893,
+       5518,
+       8364,
+       10234,
+       11133,
+       12138,
+       12750,
+       13252,
+       13717,
+       13967,
+       14194,
+       14367,
+       14493,
+       14573,
+       14766,
+       14986,
+       15058,
+       15109,
+       15181,
+       16954,
+       19206
+      ]
+     }
+    },
+    "no_cupieron": 1138,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2576.3,
+     "p95": 3808.2,
+     "p99": 3916.0,
+     "max": 4020.2
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2232.0,
+      "p95": 3877.7,
+      "p99": 3923.7,
+      "max": 3956.4
+     },
+     "horas": {
+      "p50": 2666.1,
+      "p95": 3809.8,
+      "p99": 3915.9,
+      "max": 3948.4
+     },
+     "apartar": {
+      "p50": 2318.0,
+      "p95": 3710.4,
+      "p99": 3900.2,
+      "max": 4020.2
+     }
+    },
+    "estados": {
+     "200": 10890,
+     "201": 2613,
+     "409": 21
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2803,
+   "guardadas": 2803,
+   "nucleos": {
+    "api": 0.88,
+    "base": 0.58,
+    "k6": 0.36,
+    "equipo": 2.03
+   },
+   "esperas": {
+    "LWLock": 1.4,
+    "Trabajando": 0.6,
+    "IO": 0.3,
+    "Client": 0.1,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 250,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3750,
+    "porcentaje_bien": 47.89,
+    "fines": {
+     "bien": {
+      "personas": 1796,
+      "ms": [
+       217,
+       510,
+       536,
+       546,
+       554,
+       562,
+       569,
+       578,
+       584,
+       592,
+       600,
+       610,
+       623,
+       636,
+       650,
+       663,
+       673,
+       692,
+       721,
+       754,
+       924
+      ]
+     },
+     "sin_servicio": {
+      "personas": 1954,
+      "ms": [
+       0,
+       18,
+       32,
+       35,
+       37,
+       39,
+       40,
+       41,
+       42,
+       44,
+       45,
+       46,
+       47,
+       48,
+       50,
+       51,
+       53,
+       55,
+       59,
+       80,
+       188
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 109.4,
+     "p95": 168.5,
+     "p99": 220.5,
+     "max": 294.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 73.1,
+      "p95": 159.4,
+      "p99": 221.1,
+      "max": 294.4
+     },
+     "horas": {
+      "p50": 110.3,
+      "p95": 169.0,
+      "p99": 215.1,
+      "max": 277.2
+     },
+     "apartar": {
+      "p50": 109.8,
+      "p95": 178.6,
+      "p99": 220.7,
+      "max": 294.2
+     }
+    },
+    "estados": {
+     "200": 7479,
+     "201": 1796,
+     "503": 1954
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1986,
+   "guardadas": 1986,
+   "nucleos": {
+    "api": 0.94,
+    "base": 0.64,
+    "k6": 0.44,
+    "equipo": 2.26
+   },
+   "esperas": {
+    "LWLock": 0.8,
+    "Trabajando": 0.5,
+    "IO": 0.3,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 250,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 3750,
+    "porcentaje_bien": 75.55,
+    "fines": {
+     "bien": {
+      "personas": 2833,
+      "ms": [
+       44,
+       876,
+       1076,
+       1160,
+       1219,
+       1264,
+       1300,
+       1330,
+       1359,
+       1386,
+       1416,
+       1440,
+       1472,
+       1501,
+       1537,
+       1574,
+       1619,
+       1670,
+       1719,
+       1795,
+       2213
+      ]
+     },
+     "sin_servicio": {
+      "personas": 917,
+      "ms": [
+       8,
+       29,
+       35,
+       39,
+       44,
+       49,
+       53,
+       57,
+       60,
+       65,
+       72,
+       78,
+       83,
+       90,
+       96,
+       102,
+       108,
+       115,
+       129,
+       149,
+       246
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 261.4,
+     "p95": 403.2,
+     "p99": 483.8,
+     "max": 654.0
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 251.3,
+      "p95": 431.9,
+      "p99": 499.0,
+      "max": 553.4
+     },
+     "horas": {
+      "p50": 264.1,
+      "p95": 394.4,
+      "p99": 467.1,
+      "max": 622.5
+     },
+     "apartar": {
+      "p50": 262.7,
+      "p95": 398.1,
+      "p99": 486.2,
+      "max": 654.0
+     }
+    },
+    "estados": {
+     "200": 11767,
+     "201": 2833,
+     "409": 4,
+     "503": 917
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 3023,
+   "guardadas": 3023,
+   "nucleos": {
+    "api": 1.66,
+    "base": 1.11,
+    "k6": 0.46,
+    "equipo": 3.54
+   },
+   "esperas": {
+    "Trabajando": 1.8,
+    "LWLock": 0.9,
+    "IO": 0.3,
+    "Client": 0.2,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 300,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 4500,
+    "porcentaje_bien": 0.02,
+    "fines": {
+     "bien": {
+      "personas": 1,
+      "ms": [
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650,
+       1650
+      ]
+     },
+     "lenta": {
+      "personas": 1094,
+      "ms": [
+       1808,
+       9796,
+       15415,
+       17591,
+       18678,
+       19981,
+       21038,
+       21561,
+       21623,
+       22207,
+       22523,
+       22771,
+       23047,
+       23104,
+       23175,
+       23231,
+       23312,
+       23337,
+       23355,
+       23397,
+       26010
+      ]
+     }
+    },
+    "no_cupieron": 2405,
+    "sin_terminar": 1000,
+    "respuesta": {
+     "p50": 4532.2,
+     "p95": 6352.7,
+     "p99": 6540.4,
+     "max": 6673.1
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 4634.1,
+      "p95": 6526.0,
+      "p99": 6559.6,
+      "max": 6582.7
+     },
+     "horas": {
+      "p50": 4568.0,
+      "p95": 6270.0,
+      "p99": 6516.6,
+      "max": 6549.2
+     },
+     "apartar": {
+      "p50": 4348.4,
+      "p95": 5650.6,
+      "p99": 6543.5,
+      "max": 6673.1
+     }
+    },
+    "estados": {
+     "200": 8422,
+     "201": 1193,
+     "409": 6
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1419,
+   "guardadas": 2006,
+   "nucleos": {
+    "api": 1.08,
+    "base": 0.51,
+    "k6": 0.3,
+    "equipo": 2.13
+   },
+   "esperas": {
+    "Client": 3.8,
+    "Trabajando": 0.4,
+    "LWLock": 0.1,
+    "IO": 0.1
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 300,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 4501,
+    "porcentaje_bien": 1.18,
+    "fines": {
+     "bien": {
+      "personas": 53,
+      "ms": [
+       359,
+       389,
+       438,
+       450,
+       490,
+       616,
+       650,
+       712,
+       837,
+       894,
+       1022,
+       1083,
+       1184,
+       1269,
+       1369,
+       1503,
+       1614,
+       1687,
+       1880,
+       2025,
+       2310
+      ]
+     },
+     "lenta": {
+      "personas": 2343,
+      "ms": [
+       2267,
+       6919,
+       8712,
+       10274,
+       11749,
+       13182,
+       13645,
+       14132,
+       14445,
+       14700,
+       14923,
+       15087,
+       15229,
+       15409,
+       15572,
+       15760,
+       15841,
+       15899,
+       15942,
+       16474,
+       18646
+      ]
+     }
+    },
+    "no_cupieron": 2105,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2972.9,
+     "p95": 4086.7,
+     "p99": 4154.5,
+     "max": 4208.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3111.9,
+      "p95": 4148.6,
+      "p99": 4167.2,
+      "max": 4208.4
+     },
+     "horas": {
+      "p50": 3240.6,
+      "p95": 4110.1,
+      "p99": 4148.8,
+      "max": 4173.3
+     },
+     "apartar": {
+      "p50": 1864.5,
+      "p95": 3805.1,
+      "p99": 4124.4,
+      "max": 4158.2
+     }
+    },
+    "estados": {
+     "200": 9918,
+     "201": 2396,
+     "409": 15
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 2622,
+   "guardadas": 2622,
+   "nucleos": {
+    "api": 1.0,
+    "base": 0.65,
+    "k6": 0.4,
+    "equipo": 2.29
+   },
+   "esperas": {
+    "Trabajando": 0.4,
+    "IO": 0.1,
+    "LWLock": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 300,
+   "fila": 0,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 4501,
+    "porcentaje_bien": 35.33,
+    "fines": {
+     "bien": {
+      "personas": 1590,
+      "ms": [
+       275,
+       533,
+       579,
+       595,
+       608,
+       617,
+       629,
+       645,
+       663,
+       678,
+       692,
+       706,
+       720,
+       735,
+       749,
+       766,
+       790,
+       822,
+       862,
+       964,
+       1262
+      ]
+     },
+     "sin_servicio": {
+      "personas": 2911,
+      "ms": [
+       0,
+       1,
+       2,
+       22,
+       34,
+       38,
+       40,
+       42,
+       44,
+       45,
+       47,
+       48,
+       50,
+       51,
+       53,
+       55,
+       58,
+       61,
+       67,
+       83,
+       162
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 116.0,
+     "p95": 210.1,
+     "p99": 324.5,
+     "max": 574.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 55.3,
+      "p95": 183.5,
+      "p99": 253.0,
+      "max": 551.2
+     },
+     "horas": {
+      "p50": 119.9,
+      "p95": 207.5,
+      "p99": 263.4,
+      "max": 518.1
+     },
+     "apartar": {
+      "p50": 119.7,
+      "p95": 260.2,
+      "p99": 499.2,
+      "max": 574.9
+     }
+    },
+    "estados": {
+     "200": 6613,
+     "201": 1590,
+     "409": 1,
+     "503": 2911
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 1816,
+   "guardadas": 1816,
+   "nucleos": {
+    "api": 0.9,
+    "base": 0.59,
+    "k6": 0.5,
+    "equipo": 2.21
+   },
+   "esperas": {
+    "LWLock": 0.9,
+    "Trabajando": 0.5,
+    "IO": 0.2,
+    "Client": 0.0,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 300,
+   "fila": 0,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 4501,
+    "porcentaje_bien": 67.94,
+    "fines": {
+     "bien": {
+      "personas": 3058,
+      "ms": [
+       85,
+       787,
+       960,
+       1057,
+       1124,
+       1181,
+       1230,
+       1264,
+       1291,
+       1324,
+       1359,
+       1392,
+       1424,
+       1458,
+       1504,
+       1554,
+       1600,
+       1657,
+       1722,
+       1805,
+       2374
+      ]
+     },
+     "sin_servicio": {
+      "personas": 1443,
+      "ms": [
+       9,
+       38,
+       52,
+       63,
+       68,
+       74,
+       79,
+       84,
+       89,
+       94,
+       100,
+       104,
+       110,
+       118,
+       126,
+       135,
+       145,
+       156,
+       177,
+       209,
+       391
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 245.5,
+     "p95": 408.4,
+     "p99": 469.0,
+     "max": 576.7
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 233.8,
+      "p95": 428.0,
+      "p99": 478.8,
+      "max": 576.7
+     },
+     "horas": {
+      "p50": 251.2,
+      "p95": 402.3,
+      "p99": 460.7,
+      "max": 535.7
+     },
+     "apartar": {
+      "p50": 240.4,
+      "p95": 391.7,
+      "p99": 457.1,
+      "max": 556.3
+     }
+    },
+    "estados": {
+     "200": 12676,
+     "201": 3058,
+     "409": 3,
+     "503": 1443
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 3284,
+   "guardadas": 3284,
+   "nucleos": {
+    "api": 1.57,
+    "base": 1.15,
+    "k6": 0.48,
+    "equipo": 3.5
+   },
+   "esperas": {
+    "Trabajando": 2.3,
+    "LWLock": 0.2,
+    "Client": 0.1,
+    "IO": 0.1,
+    "Lock": 0.0
+   }
+  },
+  {
+   "paso": "original",
+   "version": "f16931e",
+   "ritmo": 20,
+   "fila": 60,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 301,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 301,
+      "ms": [
+       17,
+       18,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       20,
+       20,
+       20,
+       20,
+       21,
+       21,
+       22,
+       22,
+       23,
+       23,
+       25,
+       28,
+       89
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 3.6,
+     "p95": 5.5,
+     "p99": 9.7,
+     "max": 58.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 4.2,
+      "p95": 5.7,
+      "p99": 9.0,
+      "max": 43.4
+     },
+     "horas": {
+      "p50": 3.6,
+      "p95": 5.3,
+      "p99": 8.4,
+      "max": 26.9
+     },
+     "apartar": {
+      "p50": 3.5,
+      "p95": 6.1,
+      "p99": 12.7,
+      "max": 58.6
+     }
+    },
+    "estados": {
+     "200": 1255,
+     "201": 301
+    }
+   },
+   "en_fila": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       9,
+       10,
+       10,
+       10,
+       10,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11,
+       12,
+       13,
+       14,
+       14,
+       15,
+       15,
+       15,
+       16,
+       18,
+       75
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.7,
+     "p95": 4.8,
+     "p99": 8.2,
+     "max": 41.8
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.1,
+      "p95": 5.3,
+      "p99": 8.2,
+      "max": 41.8
+     },
+     "horas": {
+      "p50": 2.4,
+      "p95": 4.1,
+      "p99": 7.5,
+      "max": 23.0
+     },
+     "apartar": {
+      "p50": 6.1,
+      "p95": 13.0,
+      "p99": 17.5,
+      "max": 18.7
+     }
+    },
+    "estados": {
+     "200": 3604,
+     "201": 16
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 332,
+   "guardadas": 332,
+   "nucleos": {
+    "api": 0.47,
+    "base": 0.28,
+    "k6": 0.17,
+    "equipo": 1.08
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "Client": 0.1,
+    "IO": 0.0
+   }
+  },
+  {
+   "paso": "ligera",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 60,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 300,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 300,
+      "ms": [
+       13,
+       14,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       15,
+       15,
+       15,
+       15,
+       16,
+       16,
+       16,
+       16,
+       17,
+       18,
+       20,
+       87
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.7,
+     "p95": 4.0,
+     "p99": 7.3,
+     "max": 49.4
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.4,
+      "p95": 4.4,
+      "p99": 7.6,
+      "max": 45.1
+     },
+     "horas": {
+      "p50": 2.7,
+      "p95": 3.7,
+      "p99": 5.7,
+      "max": 20.9
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 3.8,
+      "p99": 14.1,
+      "max": 49.4
+     }
+    },
+    "estados": {
+     "200": 1245,
+     "201": 300
+    }
+   },
+   "en_fila": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       7,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       9,
+       9,
+       9,
+       9,
+       11,
+       11,
+       11,
+       12,
+       12,
+       13,
+       13,
+       72
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 3.5,
+     "p99": 5.9,
+     "max": 45.7
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.2,
+      "p95": 4.0,
+      "p99": 8.5,
+      "max": 45.7
+     },
+     "horas": {
+      "p50": 1.9,
+      "p95": 3.0,
+      "p99": 5.1,
+      "max": 22.0
+     },
+     "apartar": {
+      "p50": 3.7,
+      "p95": 8.0,
+      "p99": 9.2,
+      "max": 9.5
+     }
+    },
+    "estados": {
+     "200": 3604,
+     "201": 15
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 331,
+   "guardadas": 331,
+   "nucleos": {
+    "api": 0.34,
+    "base": 0.25,
+    "k6": 0.16,
+    "equipo": 0.88
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.0,
+    "Client": 0.0
+   }
+  },
+  {
+   "paso": "cupo",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 60,
+   "procesos": 1,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 300,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 300,
+      "ms": [
+       13,
+       13,
+       13,
+       14,
+       14,
+       14,
+       14,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       15,
+       16,
+       16,
+       17,
+       18,
+       31,
+       145
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.7,
+     "p95": 4.0,
+     "p99": 9.7,
+     "max": 132.1
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 3.2,
+      "p95": 4.5,
+      "p99": 8.4,
+      "max": 35.4
+     },
+     "horas": {
+      "p50": 2.7,
+      "p95": 3.8,
+      "p99": 6.0,
+      "max": 24.7
+     },
+     "apartar": {
+      "p50": 2.0,
+      "p95": 4.3,
+      "p99": 80.4,
+      "max": 132.1
+     }
+    },
+    "estados": {
+     "200": 1235,
+     "201": 300
+    }
+   },
+   "en_fila": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       7,
+       7,
+       7,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       9,
+       9,
+       9,
+       10,
+       11,
+       11,
+       11,
+       12,
+       12,
+       13,
+       59
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 1.9,
+     "p95": 3.5,
+     "p99": 6.1,
+     "max": 35.9
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.1,
+      "p95": 4.0,
+      "p99": 6.8,
+      "max": 35.9
+     },
+     "horas": {
+      "p50": 1.9,
+      "p95": 3.0,
+      "p99": 4.7,
+      "max": 29.0
+     },
+     "apartar": {
+      "p50": 4.2,
+      "p95": 11.1,
+      "p99": 16.0,
+      "max": 17.2
+     }
+    },
+    "estados": {
+     "200": 3606,
+     "201": 16,
+     "409": 2
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 332,
+   "guardadas": 332,
+   "nucleos": {
+    "api": 0.32,
+    "base": 0.25,
+    "k6": 0.16,
+    "equipo": 0.86
+   },
+   "esperas": {
+    "Trabajando": 0.1,
+    "IO": 0.0,
+    "LWLock": 0.0
+   }
+  },
+  {
+   "paso": "procesos",
+   "version": "2432553",
+   "ritmo": 20,
+   "fila": 60,
+   "procesos": 4,
+   "segundos": 15,
+   "normal": {
+    "llegaron": 300,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 300,
+      "ms": [
+       11,
+       12,
+       12,
+       13,
+       13,
+       13,
+       13,
+       13,
+       14,
+       14,
+       14,
+       14,
+       15,
+       15,
+       15,
+       16,
+       16,
+       18,
+       24,
+       46,
+       211
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.5,
+     "p95": 4.5,
+     "p99": 30.7,
+     "max": 200.6
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.5,
+      "p95": 4.0,
+      "p99": 11.8,
+      "max": 32.2
+     },
+     "horas": {
+      "p50": 2.5,
+      "p95": 3.7,
+      "p99": 8.8,
+      "max": 34.7
+     },
+     "apartar": {
+      "p50": 2.2,
+      "p95": 24.2,
+      "p99": 101.9,
+      "max": 200.6
+     }
+    },
+    "estados": {
+     "200": 1243,
+     "201": 300
+    }
+   },
+   "en_fila": {
+    "llegaron": 901,
+    "porcentaje_bien": 100.0,
+    "fines": {
+     "bien": {
+      "personas": 901,
+      "ms": [
+       7,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       9,
+       9,
+       9,
+       9,
+       9,
+       10,
+       10,
+       10,
+       10,
+       11,
+       12,
+       13,
+       176
+      ]
+     }
+    },
+    "no_cupieron": 0,
+    "sin_terminar": 0,
+    "respuesta": {
+     "p50": 2.0,
+     "p95": 3.6,
+     "p99": 14.7,
+     "max": 119.3
+    },
+    "rutas": {
+     "catalogo": {
+      "p50": 2.1,
+      "p95": 3.7,
+      "p99": 11.8,
+      "max": 71.2
+     },
+     "horas": {
+      "p50": 2.0,
+      "p95": 3.3,
+      "p99": 10.9,
+      "max": 35.6
+     },
+     "apartar": {
+      "p50": 21.3,
+      "p95": 115.3,
+      "p99": 118.7,
+      "max": 119.3
+     }
+    },
+    "estados": {
+     "200": 3615,
+     "201": 16,
+     "409": 11
+    }
+   },
+   "empalmes": 0,
+   "confirmadas": 332,
+   "guardadas": 332,
+   "nucleos": {
+    "api": 0.38,
+    "base": 0.29,
+    "k6": 0.16,
+    "equipo": 0.96
+   },
+   "esperas": {
+    "Trabajando": 0.4,
+    "IO": 0.0,
+    "Client": 0.0
+   }
+  }
+ ]
+}

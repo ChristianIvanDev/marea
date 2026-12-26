@@ -27,7 +27,7 @@ Con tope de peticiones, primero se le dice que no a quien apenas entra, después
 
 ## Se mide en una máquina vacía
 
-En una computadora con otras cosas abiertas, una versión con menos trabajo llegó a salir peor que la original. Por eso las vueltas publicadas se corren en máquinas de GitHub, tres veces y en equipos distintos.
+En una computadora con otras cosas abiertas, una versión con menos trabajo llegó a salir peor que la original. Por eso las vueltas publicadas se corren en máquinas de GitHub, tres veces y en equipos distintos, y siempre se muestra la peor.
 
 ## k6 como dependencia de Go
 

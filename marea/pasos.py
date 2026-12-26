@@ -3,7 +3,7 @@
 import os
 
 ORIGINAL = os.environ.get("MAREA_ORIGINAL", "f16931e")
-MEJORADA = os.environ.get("MAREA_MEJORADA", "carga")
+MEJORADA = os.environ.get("MAREA_MEJORADA", "2432553")
 LIGERO = ("--no-access-log", "--http", "httptools")
 SIN_CUPO = {"EN_CURSO_MAX": "1000000"}
 

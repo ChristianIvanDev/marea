@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       mejorada:
-        description: Rama o commit de Turno con los arreglos
-        default: carga
+        description: Commit de Turno con los arreglos (una rama va como origin/rama)
+        default: '2432553'
 permissions:
   contents: read
 jobs:
@@ -23,7 +23,7 @@ jobs:
     env:
       MAREA_DSN: host=127.0.0.1 port=5432 user=postgres password=postgres
       MAREA_TURNO: ${{ github.workspace }}/turno
-      MAREA_MEJORADA: ${{ github.event_name == 'workflow_dispatch' && format('origin/{0}', inputs.mejorada) || 'origin/carga' }}
+      MAREA_MEJORADA: ${{ inputs.mejorada }}
     steps:
       - uses: actions/checkout@v4
         with: { path: marea }

@@ -12,7 +12,7 @@ const crear = <K extends keyof HTMLElementTagNameMap>(tipo: K, props: Partial<HT
   return e;
 };
 const numero = (n: number) => n.toLocaleString('es-MX');
-const { original, ligera, cupo, procesos } = datos.pasos;
+const { original, ligera, procesos } = datos.pasos;
 const mayor = RITMOS.at(-1)!;
 const tope = (n: number) => (n === mayor ? `${n} o más` : `${n}`);
 
@@ -57,8 +57,10 @@ $('tabla').append(tabla);
 
 const control = $<HTMLInputElement>('ritmo');
 control.max = String(RITMOS.length - 1);
-// Empieza en el primer ritmo en el que la versión original ya no puede con casi nadie.
-const inicial = Math.max(0, RITMOS.findIndex((r) => punto('original', r).bien < 50));
+// Empieza donde más se nota la diferencia entre las cuatro. `quiebre` es donde la original ya no puede con casi nadie.
+const primero = (paso: Paso) => Math.max(0, RITMOS.findIndex((r) => punto(paso, r).bien < 50));
+const inicial = primero('ligera');
+const quiebre = RITMOS[primero('original')]!;
 const tanques = new Tanques(lienzos, avisos, RITMOS[inicial]!);
 
 function elegir(i: number): void {
@@ -82,13 +84,14 @@ pausa.addEventListener('click', () => { tanques.pausar(!tanques.pausado); rotula
 rotular();
 elegir(inicial);
 
-const saturado = punto('original', RITMOS[inicial]!);
-$('roto').textContent = `El procesador de la API, no la base de datos. Python atiende con un solo núcleo por proceso: a ${RITMOS[inicial]} personas por segundo la API ocupaba el ${Math.min(100, Math.round(saturado.nucleos.api * 100))}\u00a0% del suyo, y PostgreSQL el ${Math.round(saturado.nucleos.base * 100)}\u00a0% de otro. Como aceptaba a todos, la fila crecía y todos terminaban esperando.`;
-$('arreglo').textContent = `Quité trabajo repetido en cada petición y pasó de ${original.aguanta} a ${tope(ligera.aguanta)} por segundo. Avisar a tiempo no sube ese número (${tope(cupo.aguanta)}), pero evita que se trabe para todos: con el doble de gente de la que cabe, atiende bien a los que sí. Con cuatro procesos llegó a ${tope(procesos.aguanta)}.`;
+const saturado = punto('original', quiebre);
+$('roto').textContent = `El procesador de la API, no la base de datos. Python atiende con un solo núcleo por proceso: a ${quiebre} personas por segundo la API ocupaba el ${Math.min(100, Math.round(saturado.nucleos.api * 100))}\u00a0% del suyo, y PostgreSQL el ${Math.round(saturado.nucleos.base * 100)}\u00a0% de otro. Como aceptaba a todos, la fila crecía y todos terminaban esperando.`;
+const ultimo = (paso: Paso) => porciento(punto(paso, mayor).bien);
+$('arreglo').textContent = `Quitar trabajo repetido en cada petición la llevó de ${original.aguanta} a ${tope(ligera.aguanta)} por segundo. Avisar a tiempo no sube ese número, pero cambia lo que pasa después: con ${mayor} por segundo atiende bien al ${ultimo('cupo')}, y sin el aviso, al ${ultimo('ligera')}. Repartirla en cuatro procesos la llevó a ${tope(procesos.aguanta)}, y solo porque había núcleos libres: en un equipo con 2 no ayudó.`;
 const f = original.fila;
 $('sospecha').textContent = f
   ? `Que muchos quisieran la misma hora. Turno los forma de uno en uno, así que mandé a ${f.fila} personas por segundo con el mismo consultorio mientras llegaban otras ${f.ritmo} normales. A las normales les fue bien al ${porciento(f.bien)}: esa fila avanza tan rápido que no estorba.`
   : '';
-$('nunca').textContent = `Las citas. Llegaron ${numero(datos.personas)} personas simuladas y se confirmaron ${numero(datos.citas)} citas. ${datos.empalmes === 0 ? 'Ninguna quedó encimada con otra' : `${numero(datos.empalmes)} quedaron encimadas`} y ${datos.perdidas === 0 ? 'ninguna confirmada se perdió' : `${numero(datos.perdidas)} confirmadas se perdieron`}, ni con la API trabada.`;
-$('metodo').textContent = `Cada persona pide el catálogo, revisa tres días y aparta una hora. Llegan a ritmo fijo durante ${datos.segundos} segundos, aunque la API se atrase, sobre una base con más de 300,000 citas. La gente (k6), la API y PostgreSQL comparten un equipo con ${datos.equipo.nucleos} núcleos (${datos.equipo.sistema}). Es la mediana de ${datos.vueltas} ${datos.vueltas === 1 ? 'vuelta' : 'vueltas'}, y una versión «aguanta» un ritmo si en todas atendió bien al menos al 99\u00a0%.`;
+$('nunca').textContent = `Las citas. Llegaron ${numero(datos.personas)} personas simuladas y se confirmaron ${numero(datos.citas)} citas. ${datos.empalmes === 0 ? 'Ninguna quedó encimada con otra' : `${numero(datos.empalmes)} quedaron encimadas`} y ${datos.perdidas === 0 ? 'ninguna confirmada se perdió' : `${numero(datos.perdidas)} confirmadas se perdieron`}, ni con la API trabada. Lo que sí pasó en la versión original: ${numero(original.sin_avisar)} citas se guardaron tan tarde que la persona ya no recibió la confirmación. Con los arreglos ${datos.pasos.procesos.sin_avisar + datos.pasos.cupo.sin_avisar + ligera.sin_avisar === 0 ? 'no quedó ninguna así' : 'quedaron menos'}.`;
+$('metodo').textContent = `Cada persona pide el catálogo, revisa tres días y aparta una hora. Llegan a ritmo fijo durante ${datos.segundos} segundos, aunque la API se atrase, sobre una base con más de 300,000 citas. La gente (k6), la API y PostgreSQL comparten una máquina de GitHub con ${datos.equipo.nucleos} núcleos. Hice ${datos.vueltas} vueltas en máquinas distintas y aquí siempre se muestra la peor. Una versión «aguanta» un ritmo si aun en esa atendió bien al menos al 99\u00a0%.`;
 descargo();

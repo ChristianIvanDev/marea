@@ -35,14 +35,15 @@ def vuelta(ruta, corridas):
     return ruta
 
 
-def test_toma_la_mediana_y_exige_que_todas_las_vueltas_aguanten(tmp_path):
+def test_toma_la_peor_vuelta_y_exige_que_todas_las_vueltas_aguanten(tmp_path):
     vueltas = [
         vuelta(tmp_path / f"{i}.json", [corrida("original", 20, 100), corrida("original", 40, bien), corrida("original", 20, 90, fila=60)])
         for i, bien in enumerate((100, 97, 99.5))
     ]
     t = juntar(vueltas, tmp_path / "s.json")
     p = t["pasos"]["original"]
-    assert [x["bien"] for x in p["ritmos"]] == [100, 99.5]
+    assert [x["bien"] for x in p["ritmos"]] == [100, 97]
+    assert [x["p95"] for x in p["ritmos"]] == [0, 3]
     assert p["aguanta"] == 20  # en 40, una vuelta de tres quedó en 97
     assert (p["fila"]["bien"], p["fila"]["bien_fila"], p["fila"]["fila"]) == (90, 50, 60)
     assert (t["personas"], t["corridas"], t["vueltas"]) == (3 * 400, 9, 3)
