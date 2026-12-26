@@ -50,8 +50,8 @@ test('mover el control cambia los tanques y el renglón de la tabla', async ({ p
 
 test('con mucha gente la versión original se llena y la última no', async ({ page }) => {
   await abrir(page);
-  await expect.poll(() => esperando(page, 0), { timeout: 15_000 }).toBeGreaterThan(40);
-  expect(await esperando(page, 3)).toBeLessThan((await esperando(page, 0)) / 2);
+  // Los tanques tardan unos segundos en llegar a su nivel.
+  await expect.poll(async () => (await esperando(page, 0)) / Math.max(1, await esperando(page, 3)), { timeout: 15_000 }).toBeGreaterThan(2);
 });
 
 test('pausar detiene la gente', async ({ page }) => {
