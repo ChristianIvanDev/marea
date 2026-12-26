@@ -3,6 +3,7 @@ import json
 import pytest
 
 from marea.__main__ import aguanta, juntar
+from marea.correr import _grupo
 
 
 def corrida(paso, ritmo, bien, *, fila=0, empalmes=0, confirmadas=10, guardadas=10):
@@ -10,6 +11,7 @@ def corrida(paso, ritmo, bien, *, fila=0, empalmes=0, confirmadas=10, guardadas=
         "llegaron": 100,
         "porcentaje_bien": bien,
         "no_cupieron": 0,
+        "sin_terminar": 3,
         "respuesta": {"p50": 5, "p95": 100 - bien, "p99": 9, "max": 9},
         "fines": {"bien": {"personas": int(bien), "ms": [1, 2, 3]}},
     }
@@ -53,6 +55,8 @@ def test_cuenta_las_citas_encimadas_y_las_perdidas(tmp_path):
         tmp_path / "s.json",
     )
     assert (t["empalmes"], t["perdidas"], t["citas"]) == (2, 2, 17)
+    assert t["pasos"]["cupo"]["sin_avisar"] == 4
+    assert t["pasos"]["cupo"]["ritmos"][0]["fuera"] == 3
 
 
 def test_no_junta_vueltas_incompletas(tmp_path):
@@ -65,3 +69,13 @@ def test_no_junta_vueltas_incompletas(tmp_path):
 def test_un_ritmo_alto_que_sale_bien_no_tapa_uno_menor_que_fallo():
     assert aguanta([{"ritmo": 20, "vueltas": [100]}, {"ritmo": 40, "vueltas": [80]}, {"ritmo": 60, "vueltas": [100]}]) == 20
     assert aguanta([{"ritmo": 20, "vueltas": [50]}]) == 0
+
+
+def test_quien_seguia_esperando_al_final_cuenta_como_mal_atendido():
+    m = {
+        "persona{grupo:normal,fin:bien}": {"values": {"count": 60, "min": 1, "max": 9}},
+        "persona{grupo:normal,fin:lenta}": {"values": {"count": 10, "min": 1, "max": 9}},
+        "dropped_iterations{scenario:normal}": {"values": {"count": 5}},
+    }
+    g = _grupo(m, "normal", 100)
+    assert (g["llegaron"], g["no_cupieron"], g["sin_terminar"], g["porcentaje_bien"]) == (100, 5, 25, 60)

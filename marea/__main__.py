@@ -77,7 +77,7 @@ def juntar(archivos: list[Path], salida: Path) -> dict:
             "p95": round(median(c["normal"]["respuesta"]["p95"] for c in cs)),
             "nucleos": {k: round(median(c["nucleos"][k] for c in cs), 2) for k in ("api", "base")},
             "llegaron": n["llegaron"],
-            "fuera": n["no_cupieron"],
+            "fuera": n["no_cupieron"] + n["sin_terminar"],
             "fines": n["fines"],
         }
         if fila:
@@ -87,6 +87,9 @@ def juntar(archivos: list[Path], salida: Path) -> dict:
     for p in pasos.values():
         p["aguanta"] = aguanta(p["ritmos"])
     corridas = [c for cs in puntos.values() for c in cs]
+    for nombre, p in pasos.items():
+        # Guardadas, pero la persona se fue o seguía esperando sin saberlo.
+        p["sin_avisar"] = sum(max(0, c["guardadas"] - c["confirmadas"]) for c in corridas if c["paso"] == nombre)
     total = {
         "fecha": max(v["fecha"] for v in vueltas),
         "equipo": vueltas[0]["equipo"],

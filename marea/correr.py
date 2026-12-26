@@ -215,8 +215,8 @@ def corrida(ref: str, ritmo: int, *, fila: int = 0, procesos: int = 1, segundos:
         "fila": fila,
         "procesos": procesos,
         "segundos": segundos,
-        "normal": _grupo(m, "normal"),
-        **({"en_fila": _grupo(m, "fila")} if fila else {}),
+        "normal": _grupo(m, "normal", ritmo * segundos),
+        **({"en_fila": _grupo(m, "fila", fila * segundos)} if fila else {}),
         "empalmes": empalmes,
         "confirmadas": int(_valor(m, "confirmadas", "count")),
         "guardadas": guardadas,
@@ -237,20 +237,22 @@ def _tiempos(m: dict, clave: str) -> dict:
     return {n: round(_valor(m, clave, c), 1) for n, c in (("p50", "p(50)"), ("p95", "p(95)"), ("p99", "p(99)"), ("max", "max"))}
 
 
-def _grupo(m: dict, g: str) -> dict:
-    """Cómo le fue a un grupo de personas. Quien no alcanzó a entrar también cuenta."""
+def _grupo(m: dict, g: str, llegaron: int) -> dict:
+    """Cómo le fue a un grupo de personas. Quien no alcanzó a entrar, o seguía esperando al final, también cuenta."""
     fines = {}
     for f in FINES:
         clave = f"persona{{grupo:{g},fin:{f}}}"
         if n := int(_valor(m, clave, "count")):
             fines[f] = {"personas": n, "ms": [round(_valor(m, clave, c)) for c in CORTES]}
     fuera = int(_valor(m, f"dropped_iterations{{scenario:{g}}}", "count"))
-    llegaron = sum(f["personas"] for f in fines.values()) + fuera
+    contadas = sum(f["personas"] for f in fines.values()) + fuera
+    llegaron = max(llegaron, contadas)  # quienes seguían esperando al cortar no salen en las cuentas de k6
     return {
         "llegaron": llegaron,
         "porcentaje_bien": round(100 * fines.get("bien", {}).get("personas", 0) / max(1, llegaron), 2),
         "fines": fines,
         "no_cupieron": fuera,
+        "sin_terminar": llegaron - contadas,
         "respuesta": _tiempos(m, f"respuesta{{grupo:{g}}}"),
         "rutas": {r: _tiempos(m, f"respuesta{{grupo:{g},ruta:{r}}}") for r in ("catalogo", "horas", "apartar")},
         "estados": {e: int(v) for e in ("0", "200", "201", "409", "422", "500", "503") if (v := _valor(m, f"estados{{grupo:{g},estado:{e}}}", "count"))},

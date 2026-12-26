@@ -11,7 +11,7 @@ export interface Punto {
 export interface Medicion {
   fecha: string; equipo: { sistema: string; nucleos: number; procesador: string; python: string };
   vueltas: number; segundos: number; versiones: Record<Paso, string>; corridas: number; personas: number; citas: number; empalmes: number; perdidas: number;
-  pasos: Record<Paso, { ritmos: Punto[]; aguanta: number; fila?: Punto & { fila: number; bien_fila: number } }>;
+  pasos: Record<Paso, { ritmos: Punto[]; aguanta: number; sin_avisar: number; fila?: Punto & { fila: number; bien_fila: number } }>;
 }
 
 export const datos = medicion as unknown as Medicion;
