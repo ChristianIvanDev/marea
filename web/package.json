@@ -1,0 +1,29 @@
+{
+  "name": "marea",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cuánta gente aguanta Turno a la vez, qué se rompe primero y cuánto mejora.",
+  "license": "MIT",
+  "author": "Christian Ivan Espinoza Gaytan",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "navegador": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/sofia-sans": "^6.0.0",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "http-server": "^14.1.1",
+    "typescript": "5.9",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "optionalDependencies": {
+    "@embedded-postgres/windows-x64": "^18.7.0-beta.19"
+  }
+}

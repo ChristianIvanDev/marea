@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marea: cuánta gente aguanta una API antes de trabarse</title>
+<meta name="description" content="Sube el ritmo al que llega la gente y mira cuál de las cuatro versiones de Turno se llena. Con tiempos medidos.">
+<meta property="og:title" content="Marea: cuánta gente aguanta una API antes de trabarse">
+<meta property="og:description" content="Sube el ritmo al que llega la gente y mira cuál de las cuatro versiones de Turno se llena. Con tiempos medidos.">
+<meta property="og:image" content="https://christianivandev.github.io/marea/og.png">
+<meta property="og:url" content="https://christianivandev.github.io/marea/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<script type="module" src="./src/app.ts"></script>
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./"><img src="./favicon.svg" alt="" width="36" height="36">Marea</a>
+  <a href="https://github.com/ChristianIvanDev/marea">Ver el código</a>
+</header>
+
+<main>
+  <section class="inicio">
+    <h1 id="titular"></h1>
+    <p><a href="https://christianivandev.github.io/turno/">Turno</a> es mi API para apartar citas. Le mandé cada vez más gente hasta que se trabó, busqué por qué y la arreglé. Sube el ritmo y mira qué versión se llena.</p>
+  </section>
+
+  <div class="mando">
+    <label for="ritmo">Llegan <output id="cuantas" for="ritmo"></output> personas por segundo</label>
+    <input type="range" id="ritmo" min="0" step="1">
+    <button type="button" id="pausa"></button>
+  </div>
+
+  <div class="tanques" id="tanques"></div>
+  <ul class="clave" aria-label="Qué significa cada punto">
+    <li><i class="poco"></i>Acaba de entrar</li>
+    <li><i class="medio"></i>Lleva más de 1 segundo</li>
+    <li><i class="mucho"></i>Lleva más de 3</li>
+    <li><i class="bien"></i>Sale con su cita</li>
+    <li><i class="no"></i>Se va sin cita</li>
+  </ul>
+
+  <section class="tabla" aria-labelledby="titulo-tabla">
+    <h2 id="titulo-tabla">Tabla de mareas</h2>
+    <p>De cada cien personas, a cuántas les fue bien: ninguna respuesta tardó más de un segundo ni les falló. Toca un renglón para verlo arriba.</p>
+    <div id="tabla"></div>
+  </section>
+
+  <section class="hallazgos" aria-label="Lo que encontré">
+    <article>
+      <h2>Lo primero que se rompió</h2>
+      <p id="roto"></p>
+    </article>
+    <article>
+      <h2>Lo que lo arregló</h2>
+      <p id="arreglo"></p>
+    </article>
+    <article>
+      <h2>Lo que sospechaba y no era</h2>
+      <p id="sospecha"></p>
+    </article>
+    <article>
+      <h2>Lo que nunca falló</h2>
+      <p id="nunca"></p>
+    </article>
+  </section>
+
+  <section class="metodo" aria-labelledby="titulo-metodo">
+    <h2 id="titulo-metodo">Cómo se midió</h2>
+    <p id="metodo"></p>
+    <p>En el dibujo, el ritmo y los tiempos son los medidos, pero quién tarda cuánto se reparte al azar. En la medición la fila crece poco a poco; aquí ya empieza crecida.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Hecho por <a href="https://christianivandev.github.io/">Christian Ivan Espinoza Gaytan</a>.</p>
+  <button type="button" id="ver-descargo" class="enlace">Condiciones de uso</button>
+</footer>
+
+<dialog id="descargo" aria-labelledby="descargo-titulo">
+  <h2 id="descargo-titulo">Antes de ver los números</h2>
+  <ul>
+    <li>Son <strong>mediciones de una sola computadora</strong> con gente simulada. En otro equipo saldrán números distintos.</li>
+    <li>Sirven para comparar las versiones entre sí. No prometen cuánta gente aguantará tu sistema: eso hay que medirlo.</li>
+    <li>Se ofrecen sin garantía. La página no pide ni guarda datos tuyos.</li>
+  </ul>
+  <label class="acepto"><input type="checkbox" id="acepto"> Entiendo que los números pueden cambiar y acepto las condiciones</label>
+  <button type="button" id="continuar" class="principal" disabled>Aceptar y continuar</button>
+</dialog>
+<noscript>Marea necesita JavaScript para mostrar las mediciones.</noscript>
+</body>
+</html>

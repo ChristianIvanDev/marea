@@ -1,0 +1,20 @@
+[project]
+name = "marea"
+version = "1.0.0"
+description = "Cuánta gente aguanta Turno a la vez, qué se rompe primero y cuánto mejora."
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["psutil==7.*", "psycopg[binary,pool]==3.3.10"]
+
+[tool.setuptools]
+packages = ["marea"]
+
+[tool.pytest.ini_options]
+testpaths = ["pruebas"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 180
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

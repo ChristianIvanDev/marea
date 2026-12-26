@@ -1,0 +1,8 @@
+node_modules/
+.datos/
+.venv/
+__pycache__/
+*.egg-info/
+test-results/
+playwright-report/
+dist/

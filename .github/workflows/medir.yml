@@ -1,0 +1,47 @@
+name: Medir
+# Tres vueltas completas, cada una en su propia máquina. Se corre a mano: tarda cerca de media hora.
+on:
+  workflow_dispatch:
+    inputs:
+      mejorada:
+        description: Rama o commit de Turno con los arreglos
+        default: carga
+permissions:
+  contents: read
+jobs:
+  vuelta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix: { vuelta: [1, 2, 3] }
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env: { POSTGRES_PASSWORD: postgres }
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 20 --shm-size 512m
+    env:
+      MAREA_DSN: host=127.0.0.1 port=5432 user=postgres password=postgres
+      MAREA_TURNO: ${{ github.workspace }}/turno
+      MAREA_MEJORADA: ${{ github.event_name == 'workflow_dispatch' && format('origin/{0}', inputs.mejorada) || 'origin/carga' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: marea }
+      - uses: actions/checkout@v4
+        with: { repository: ChristianIvanDev/turno, path: turno, fetch-depth: 0 }
+      - uses: actions/setup-go@v5
+        with: { go-version: '1.27', cache-dependency-path: marea/carga/go.sum }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Preparar
+        run: |
+          mkdir -p marea/.datos && (cd marea/carga && go build -o ../.datos/k6 go.k6.io/k6/v2)
+          git -C turno show "$MAREA_MEJORADA:requirements.txt" > requisitos.txt
+          pip install -r requisitos.txt -e ./marea
+          docker exec "$(docker ps -q)" sh -c "printf 'shared_buffers = 256MB\nmax_wal_size = 4GB\nmax_connections = 200\n' >> \"\$PGDATA/postgresql.conf\""
+          docker restart "$(docker ps -q)" && sleep 5
+      - run: python -m marea medir --salida ../vuelta-${{ matrix.vuelta }}.json
+        working-directory: marea
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'vuelta-${{ matrix.vuelta }}', path: 'vuelta-${{ matrix.vuelta }}.json' }
